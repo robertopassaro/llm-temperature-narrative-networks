@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE
+.idea/
+
+# macOS
+.DS_Store
+
+# Environment — never commit real keys
+.env
+
+# Generated outputs (regenerable by running the pipeline)
+experiment_runs/

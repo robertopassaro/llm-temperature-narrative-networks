@@ -1,0 +1,11 @@
+mistralai
+python-dotenv
+nltk
+spacy
+emoatlas
+networkx
+numpy
+pandas
+matplotlib
+seaborn
+statsmodels
